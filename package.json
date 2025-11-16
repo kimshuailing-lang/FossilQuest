@@ -1,0 +1,15 @@
+{
+  "name": "fossilquest",
+  "version": "1.0.0",
+  "description": "Fossil Quest 官网预览",
+  "main": "scripts.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
